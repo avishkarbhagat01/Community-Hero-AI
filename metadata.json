@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero AI",
+  "description": "Hyperlocal Problem Solver that enables citizen engagement, problem reporting, duplicate detection, and automated AI analysis via Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
